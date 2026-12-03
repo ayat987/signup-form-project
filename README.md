@@ -1,17 +1,21 @@
-## signup-form-project
+# Sign Up Form
 
-The reference screen is a standalone account sign-up form. It has a pale blue page background, a blue **Sign Up** heading, and a short prompt above a centered white card with rounded corners and a soft shadow. The form controls are arranged vertically, followed by a full-width dark blue **Sign Up** button.
+A simple sign-up form interface for collecting basic account details and a user's interests. The design uses a centered form card, a light blue background, and a clear call to action.
 
-### Form fields
+## Form fields
 
-| Field | Control | Details shown in the reference |
-| --- | --- | --- |
-| Name | Text input | Labeled “Enter your name”. |
-| Email address | Text input | Labeled “Enter your gmail” in the design. |
-| Password | Password input | The label is “password”. |
-| Gender | Radio buttons | The choices shown are Male and Female. |
-| Field of interest | Dropdown | Starts with “Choose your interest”; the available choices are not shown. |
+- Name
+- Email address
+- Password
+- Gender: Male or Female
+- Field of interest
 
-### Intended flow
+## Design
 
-The user enters their name, email address, and password, chooses a gender and an area of interest, then submits the form with **Sign Up**. The screenshot documents the layout and visible controls only; it does not define validation rules, the available interest options, or what happens after submission.
+The page has a blue heading and a short introduction above a white card with rounded corners and a subtle shadow. Form fields are arranged vertically, with a full-width **Sign Up** button at the bottom.
+
+## Usage
+
+Enter the requested details, choose a gender and an area of interest, then select **Sign Up**.
+
+> This README describes the interface shown in the design. Account creation, input validation, and form submission depend on the project implementation.
